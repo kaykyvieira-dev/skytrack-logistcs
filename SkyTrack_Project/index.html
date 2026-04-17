@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyTrack - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🚀 SkyTrack Drones</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="cadastro.html">Cadastrar Drone</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="resumo-frota">
+            <h2>Resumo da Frota</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome do Drone</th>
+                            <th>Número de Série</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="truncate">Sky-X1 Alpha Ultra Long Range</td>
+                            <td>SN-2026-01</td>
+                            <td><span class="status-online">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td class="truncate">Interceptor-Z</td>
+                            <td>SN-2026-05</td>
+                            <td><span class="status-online">Ativo</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="alertas">
+            <h2>Cards de Alerta</h2>
+            <div class="grid-alerts">
+                <article class="card">
+                    <h3>Alerta: Drone Delta-7</h3>
+                    <p>Bateria com ciclos acima do limite. Necessário revisão.</p>
+                </article>
+                <article class="card">
+                    <h3>Manutenção: Echo-9</h3>
+                    <p>Hélices com desgaste detectado após última missão.</p>
+                </article>
+                <article class="card">
+                    <h3>Sistema: Fox-3</h3>
+                    <p>Atualização de firmware pendente para voo noturno.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <button href="#" class="btn-sos">SOS / Ajuda</button>
+
+    <footer>
+        <address>Contato: suporte@skytrack.com | Ribeirão Preto, SP</address>
+        <p>&copy; 2026 SkyTrack Logistics</p>
+    </footer>
+</body>
+</html>
